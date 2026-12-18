@@ -23,6 +23,7 @@ backend/storage/exports/*
 # OS / IDE
 .DS_Store
 Thumbs.db
+~$*
 .vscode/
 .idea/
 *.log
